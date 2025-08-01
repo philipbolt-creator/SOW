@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPXimpact SOW Maker</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .section-title {
+            @apply text-xl font-semibold mb-4 border-b pb-2;
+        }
+        .subsection-title {
+            @apply text-lg font-medium mb-3 mt-6;
+        }
+        label {
+            @apply block text-sm font-medium text-gray-700 mb-1;
+        }
+        input[type="text"], input[type="date"], textarea {
+            @apply mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-2;
+        }
+        .table-input th, .table-input td {
+            @apply p-2 border-b border-gray-200 text-left;
+        }
+        .table-input th {
+            @apply font-semibold bg-gray-50;
+        }
+        .btn {
+            @apply inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500;
+        }
+        .btn-secondary {
+            @apply inline-flex items-center px-4 py-2 border border-gray-300 text-sm font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500;
+        }
+        .btn-danger {
+            @apply inline-flex items-center px-3 py-1 border border-transparent text-sm font-medium rounded-md text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-7xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+        <h1 class="text-3xl font-bold text-center mb-8 text-gray-800">TPXimpact SOW Maker</h1>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="input-form">
+                <h2 class="section-title">1. Statement of Works (SoW) Details</h2>
+                <div class="mb-4">
+                    <p class="text-sm text-gray-600 mb-2">Upon execution, this SOW forms part of the Call-Off Contract (reference below). [cite: 2] The Parties will execute a SOW for each set of Buyer Deliverables required. [cite: 3] Any ad-hoc Deliverables requirements are to be treated as individual requirements in their own right and the Parties should execute a separate SOW in respect of each, or alternatively agree a Variation to an existing SOW. [cite: 4] All SOWs must fall within the Specification and provisions of the Call-Off Contact. [cite: 5] The details set out within this SOW apply only in relation to the Deliverables detailed herein and will not apply to any other SOWs executed or to be executed under this Call-Off Contract, unless otherwise agreed by the Parties in writing. [cite: 6]</p>
+                    <h3 class="subsection-title">Key Information</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="customerName">Customer Name</label>
+                            <input type="text" id="customerName" name="customerName">
+                        </div>
+                        <div>
+                            <label for="supplierName">Supplier Name</label>
+                            <input type="text" id="supplierName" name="supplierName">
+                        </div>
+                        <div>
+                            <label for="subcontractors">Subcontractors</label>
+                            <input type="text" id="subcontractors" name="subcontractors">
+                        </div>
+                        <div>
+                            <label for="sowDate">Date of SoW</label>
+                            <input type="date" id="sowDate" name="sowDate">
+                        </div>
+                        <div>
+                            <label for="sowTitle">SoW Title</label>
+                            <input type="text" id="sowTitle" name="sowTitle">
+                        </div>
+                        <div>
+                            <label for="keyPersonalBuyer">Key Personnel (Buyer)</label>
+                            <input type="text" id="keyPersonalBuyer" name="keyPersonalBuyer">
+                        </div>
+                        <div>
+                            <label for="keyPersonalSupplier">Key Personnel (Supplier)</label>
+                            <input type="text" id="keyPersonalSupplier" name="keyPersonalSupplier">
+                        </div>
+                        <div>
+                            <label for="sowReference">SoW Reference</label>
+                            <input type="text" id="sowReference" name="sowReference">
+                        </div>
+                        <div>
+                            <label for="sowStartDate">SoW Start Date</label>
+                            <input type="date" id="sowStartDate" name="sowStartDate">
+                        </div>
+                        <div>
+                            <label for="sowEndDate">SoW End Date</label>
+                            <input type="date" id="sowEndDate" name="sowEndDate">
+                        </div>
+                        <div>
+                            <label for="sowDuration">Duration of SoW</label>
+                            <input type="text" id="sowDuration" name="sowDuration">
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="section-title mt-8">2. Call-Off Contract Specification – Deliverables Context</h2>
+                <div class="mb-4">
+                    <label for="sowDeliverablesBackground">SOW Deliverables Background</label>
+                    <textarea id="sowDeliverablesBackground" name="sowDeliverablesBackground" rows="4"></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="overviewOfRequirement">Overview of Requirement ("common challenges/opportunities, for example.")</label>
+                    <textarea id="overviewOfRequirement" name="overviewOfRequirement" rows="4"></textarea>
+                </div>
+
+                <h2 class="section-title mt-8">3. Buyer Requirements – SoW Deliverables</h2>
+                <div class="mb-4">
+                    <label for="outcomeDescription1">Outcome Description 1</label>
+                    <textarea id="outcomeDescription1" name="outcomeDescription1" rows="3"></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="outcomeDescription2">Outcome Description 2</label>
+                    <textarea id="outcomeDescription2" name="outcomeDescription2" rows="3"></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="outcomeDescription3">Outcome Description 3</label>
+                    <textarea id="outcomeDescription3" name="outcomeDescription3" rows="3"></textarea>
+                </div>
+
+                <h3 class="subsection-title">Milestones</h3>
+                <table class="w-full table-auto table-input" id="milestonesTable">
+                    <thead>
+                        <tr>
+                            <th>Milestone Ref</th>
+                            <th>Description</th>
+                            <th>Acceptance Criteria</th>
+                            <th>Due Date</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" value="MS01" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="date" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="MS02" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="date" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="MS03" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="date" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="MS04" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="date" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn mt-2" id="addMilestoneRow">Add Milestone Row</button>
+
+                <div class="mb-4 mt-8">
+                    <label for="deliveryPlan">Delivery Plan</label>
+                    <textarea id="deliveryPlan" name="deliveryPlan" rows="4"></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="dependencies">Dependencies</label>
+                    <textarea id="dependencies" name="dependencies" rows="4"></textarea>
+                </div>
+
+                <h2 class="section-title mt-8">4. Budget and Resourcing Plan</h2>
+                <div class="mb-4">
+                    <label for="securityApplicable">Security Applicable to SOW:</label>
+                    <p class="text-sm text-gray-600 mb-2">The Supplier confirms that all Supplier Staff working on Buyer Sites and on Buyer Systems and Deliverables, have completed Supplier Staff Vetting in accordance with Paragraph 6 (Security of Supplier Staff) of Part B – Annex 1 (Baseline Security Requirements) of Call-Off Schedule 9 (Security). [cite: 20]</p>
+                    <textarea id="securityApplicable" name="securityApplicable" rows="2" placeholder="Insert any specific security notes here."></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="cyberEssentials">Cyber Essentials Scheme:</label>
+                    <p class="text-sm text-gray-600 mb-2">The Buyer requires the Supplier to have and maintain a Cyber Essentials Plus Certificate for the work undertaken under this SOW, in accordance with Call-Off Schedule 26 (Cyber Essentials Scheme). [cite: 22]</p>
+                    <textarea id="cyberEssentials" name="cyberEssentials" rows="2" placeholder="Confirm Cyber Essentials Plus certificate status."></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="sowStandards">SOW Standards:</label>
+                    <textarea id="sowStandards" name="sowStandards" rows="3" placeholder="Insert any specific Standards applicable to this SOW (check Annex 3 of Framework Schedule 6 (Order Form Template, SOW Template and Call-Off Schedules)). [cite: 24]"></textarea>
+                </div>
+
+                <h3 class="subsection-title">Performance Management</h3>
+                <p class="text-sm text-gray-600 mb-2">[ Insert Service Levels and/or KPIs – See Call-Off Schedule 14 (Service Levels and Balanced Scorecard)] [cite: 27]</p>
+                <table class="w-full table-auto table-input" id="kpisTable">
+                    <thead>
+                        <tr>
+                            <th>Material KPIs</th>
+                            <th>Target</th>
+                            <th>Measured by</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" value="Placing Suitable Staff in 5-10 working days" class="w-full"></td>
+                            <td><input type="text" value="98%" class="w-full"></td>
+                            <td><input type="text" value="The countdown begins on agreement of each statement of work." class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn mt-2" id="addKpiRow">Add KPI Row</button>
+
+                <h3 class="subsection-title">Additional Requirements</h3>
+                <div class="mb-4">
+                    <p class="text-sm text-gray-600 mb-2">Annex 1 – Where Annex 1 of Joint Schedule 11 (Processing Data) in the Call-Off Contract does not accurately reflect the data Processor / Controller arrangements applicable to this Statement of Work, the Parties shall comply with the revised Annex 1 attached to this Statement of Work. [cite: 29]</p>
+                    <textarea id="additionalRequirements" name="additionalRequirements" rows="3" placeholder="Specify any additional requirements."></textarea>
+                </div>
+
+                <h3 class="subsection-title">Key Supplier Staff</h3>
+                <p class="text-sm text-gray-600 mb-2">Key Supplier Staff: [cite: 30]</p>
+                <table class="w-full table-auto table-input" id="keyStaffTable">
+                    <thead>
+                        <tr>
+                            <th>Key Role</th>
+                            <th>Key Staff</th>
+                            <th>Contract Details</th>
+                            <th>Employment / Engagement Route (incl. inside/outside IR35)</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" value="TPXimpact Service Owner" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" value="TPXimpact permanent staff" class="w-full"></td>
+                            <td><input type="text" value="Outside IR35" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="Head of Delivery Management" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" value="TPXimpact permanent staff" class="w-full"></td>
+                            <td><input type="text" value="Outside IR35" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn mt-2" id="addKeyStaffRow">Add Key Staff Row</button>
+
+                <h3 class="subsection-title">Additional Staff (Optional)</h3>
+                <p class="text-sm text-gray-600 mb-2">Additional staff that [Client] can request through sprint planning to support the design and delivery of the assets outlined in this SOW - i.e. where a blend of the above core team and DLUHC staff don’t have the capacity to deliver. [cite: 32]</p>
+                <table class="w-full table-auto table-input" id="optionalStaffTable">
+                    <thead>
+                        <tr>
+                            <th>Optional Role</th>
+                            <th>Key Staff</th>
+                            <th>Contract Details</th>
+                            <th>Employment / Engagement Route (incl. inside/outside IR35)</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" value="Outside IR35" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn mt-2" id="addOptionalStaffRow">Add Optional Staff Row</button>
+                <div class="mb-4 mt-4">
+                    <label for="statusDetermination">Status Determination Statement</label>
+                    <textarea id="statusDetermination" name="statusDetermination" rows="2" placeholder="Indicate whether there is any requirement to issue a Status Determination Statement. [cite: 34]"></textarea>
+                </div>
+
+
+                <h2 class="section-title mt-8">5. SOW Reporting Requirements</h2>
+                <p class="text-sm text-gray-600 mb-2">[Further to the Supplier providing the management information detailed in Paragraph 6 of Call-Off Schedule 15 (Call Off Contract Management), the Supplier shall also provide the following additional management information under and applicable to this SOW only: [cite: 36]</p>
+                <table class="w-full table-auto table-input" id="reportingTable">
+                    <thead>
+                        <tr>
+                            <th>Ref.</th>
+                            <th>Type of Information</th>
+                            <th>Which Services does this requirement apply to?</th>
+                            <th>Required regularity of Submission</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" value="1." class="w-full"></td>
+                            <td><input type="text" value="Performance" class="w-full"></td>
+                            <td><input type="text" value="All" class="w-full"></td>
+                            <td><input type="text" value="Monthly" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="1.1" class="w-full"></td>
+                            <td><input type="text" value="Burn down chart, financial forecast, planned leave of absence, placement timelines of staff and teams." class="w-full"></td>
+                            <td><input type="text" value="All" class="w-full"></td>
+                            <td><input type="text" value="Monthly" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="1.2" class="w-full"></td>
+                            <td><input type="text" value="Call-Off Contract Charges - set out in invoicing." class="w-full"></td>
+                            <td><input type="text" value="All" class="w-full"></td>
+                            <td><input type="text" value="Monthly" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="1.3" class="w-full"></td>
+                            <td><input type="text" value="Key Subcontractors - list of subcontractors and location at SOW outset and when added/removed." class="w-full"></td>
+                            <td><input type="text" value="All" class="w-full"></td>
+                            <td><input type="text" value="Ongoing" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" value="1.4" class="w-full"></td>
+                            <td><input type="text" value="Social Value - Supplier will report on performance of proposed social value goals as outlined in the bid." class="w-full"></td>
+                            <td><input type="text" value="All" class="w-full"></td>
+                            <td><input type="text" value="Quarterly" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn mt-2" id="addReportingRow">Add Reporting Row</button>
+
+                <h2 class="section-title mt-8">6. Charges</h2>
+                <div class="mb-4">
+                    <label for="callOffCharges">Call Off Contract Charges:</label>
+                    <textarea id="callOffCharges" name="callOffCharges" rows="2" placeholder="e.g., Capped Time and Materials, assuming 1 to 2 days per month in DLUHC London offices. [cite: 40]"></textarea>
+                </div>
+
+                <h3 class="subsection-title">Supplier Resource Plan and Pricing Estimate</h3>
+                <p class="text-sm text-gray-600 mb-2">Supplier resource plan and pricing estimate for 13 weeks [cite: 41]</p>
+                <table class="w-full table-auto table-input" id="resourcePlanTable">
+                    <thead>
+                        <tr>
+                            <th>Role</th>
+                            <th>Time</th>
+                            <th>Rate</th>
+                            <th>Total per week</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><input type="text" class="w-full"></td>
+                            <td><button type="button" class="btn-danger remove-row">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button" class="btn mt-2" id="addResourceRow">Add Resource Row</button>
+                <div class="mt-4">
+                    <label for="travelAllowance">Travel Allowance and Estimated Maximum Spend</label>
+                    <textarea id="travelAllowance" name="travelAllowance" rows="3" placeholder="Travel allowance to council locations outside London as and when required by DLUHC, in accordance with civil service expensing rules: Estimated maximum spend of. [cite: 41]"></textarea>
+                </div>
+                <div class="mb-4">
+                    <label for="estimatedMaximumValue">The estimated maximum value of this SOW (irrespective of the selected charging method) is therefore:</label>
+                    <input type="text" id="estimatedMaximumValue" name="estimatedMaximumValue">
+                </div>
+                <div class="mb-4">
+                    <label for="rateCardsApplicable">Rate Cards Applicable:</label>
+                    <input type="text" id="rateCardsApplicable" name="rateCardsApplicable" value="DSP">
+                </div>
+                <div class="mb-4">
+                    <label for="reimbursableExpenses">Reimbursable Expenses:</label>
+                    <textarea id="reimbursableExpenses" name="reimbursableExpenses" rows="3" placeholder="Travel allowance to council locations outside London (scoping visits to FCI councils) as and when required by DLUHC, in accordance with civil service expensing rules: Estimated maximum spend of. [cite: 44]"></textarea>
+                </div>
+
+                <h2 class="section-title mt-8">7. Signatures and Approvals</h2>
+                <p class="text-sm text-gray-600 mb-2">BY SIGNING this Statement of Work, the Parties agree that it shall be incorporated into Appendix 1 of the Order Form and incorporated into the Call-Off Contract and be legally binding on the Parties: [cite: 47]</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <h3 class="subsection-title">For and on behalf of the Supplier</h3>
+                        <label for="supplierNameSig">Name:</label>
+                        <input type="text" id="supplierNameSig" name="supplierNameSig">
+                        <label for="supplierTitleSig">Title:</label>
+                        <input type="text" id="supplierTitleSig" name="supplierTitleSig">
+                        <label for="supplierDateSig">Date:</label>
+                        <input type="date" id="supplierDateSig" name="supplierDateSig">
+                        <label for="supplierSignature">Signature:</label>
+                        <input type="text" id="supplierSignature" name="supplierSignature" placeholder="[Signature Line]">
+                    </div>
+                    <div>
+                        <h3 class="subsection-title">For and on behalf of the Buyer</h3>
+                        <label for="buyerNameSig">Name:</label>
+                        <input type="text" id="buyerNameSig" name="buyerNameSig">
+                        <label for="buyerTitleSig">Title:</label>
+                        <input type="text" id="buyerTitleSig" name="buyerTitleSig">
+                        <label for="buyerDateSig">Date:</label>
+                        <input type="date" id="buyerDateSig" name="buyerDateSig">
+                        <label for="buyerSignature">Signature:</label>
+                        <input type="text" id="buyerSignature" name="buyerSignature" placeholder="[Signature Line]">
+                    </div>
+                </div>
+
+                <h2 class="section-title mt-8">Annex 1 – Data Processing</h2>
+                <p class="text-sm text-gray-600 mb-2">Prior to the execution of this Statement of Work, the Parties shall review Annex 1 of Joint Schedule 11 (Processing Data) and if the contents of Annex 1 does not adequately cover the Processor / Controller arrangements covered by this Statement of Work, Annex 1 shall be amended as set out below and the following table shall apply to the Processing activities undertaken under this Statement of Work only: [cite: 60]</p>
+                <table class="w-full table-auto table-input" id="dataProcessingTable">
+                    <thead>
+                        <tr>
+                            <th>Description</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Identity of Controller for each Category of Personal Data</td>
+                            <td><input type="text" class="w-full"></td>
+                        </tr>
+                        <tr>
+                            <td>Duration of the Processing</td>
+                            <td><input type="text" class="w-full"></td>
+                        </tr>
+                        <tr>
+                            <td>Nature and purposes of the Processing</td>
+                            <td><input type="text" class="w-full"></td>
+                        </tr>
+                        <tr>
+                            <td>Type of Personal Data</td>
+                            <td><input type="text" class="w-full"></td>
+                        </tr>
+                        <tr>
+                            <td>Categories of Data Subject</td>
+                            <td><input type="text" class="w-full"></td>
+                        </tr>
+                        <tr>
+                            <td>Plan for return and destruction of the data once the Processing is complete, UNLESS requirement under Union or Member State law to preserve that type of data</td>
+                            <td><input type="text" class="w-full"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="output-sow bg-gray-50 p-6 rounded-md shadow-inner relative">
+                <h2 class="text-xl font-semibold mb-4 text-gray-800">Generated Statement of Work</h2>
+                <button id="downloadSOW" class="btn absolute top-6 right-6">Download SOW (.txt)</button>
+                <pre id="sowOutput" class="whitespace-pre-wrap text-sm text-gray-800 bg-white p-4 rounded-md h-[calc(100vh-200px)] overflow-y-auto border border-gray-200 shadow-sm"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const formElements = document.querySelectorAll('input, textarea');
+        const sowOutput = document.getElementById('sowOutput');
+        const downloadSOWBtn = document.getElementById('downloadSOW');
+
+        // Helper to add a row to a table
+        function addTableRow(tableId, cellInputs) {
+            const tableBody = document.querySelector(`#${tableId} tbody`);
+            const newRow = tableBody.insertRow();
+            cellInputs.forEach(placeholder => {
+                const cell = newRow.insertCell();
+                const input = document.createElement('input');
+                input.type = 'text';
+                input.className = 'w-full ' + (tableId === 'milestonesTable' && placeholder === 'date' ? '' : 'text-sm'); // Specific styling if needed
+                if (placeholder === 'date') input.type = 'date';
+                if (placeholder.startsWith('prefill:')) {
+                    input.value = placeholder.split(':')[1];
+                } else if (placeholder === 'outside_ir35') {
+                    input.value = 'Outside IR35';
+                }
+                cell.appendChild(input);
+                input.addEventListener('input', generateSOW);
+            });
+            const removeCell = newRow.insertCell();
+            const removeBtn = document.createElement('button');
+            removeBtn.type = 'button';
+            removeBtn.className = 'btn-danger remove-row';
+            removeBtn.textContent = 'Remove';
+            removeBtn.onclick = function() {
+                newRow.remove();
+                generateSOW();
+            };
+            removeCell.appendChild(removeBtn);
+            generateSOW();
+        }
+
+        // Add event listeners for dynamic row additions
+        document.getElementById('addMilestoneRow').addEventListener('click', () => addTableRow('milestonesTable', ['', '', '', 'date']));
+        document.getElementById('addKpiRow').addEventListener('click', () => addTableRow('kpisTable', ['', '', '']));
+        document.getElementById('addKeyStaffRow').addEventListener('click', () => addTableRow('keyStaffTable', ['', '', '', 'outside_ir35']));
+        document.getElementById('addOptionalStaffRow').addEventListener('click', () => addTableRow('optionalStaffTable', ['', '', '', 'outside_ir35']));
+        document.getElementById('addReportingRow').addEventListener('click', () => addTableRow('reportingTable', ['', '', '', '']));
+        document.getElementById('addResourceRow').addEventListener('click', () => addTableRow('resourcePlanTable', ['', '', '', '']));
+
+        // Event listener for removing rows (delegation for existing and future rows)
+        document.querySelectorAll('.table-input').forEach(table => {
+            table.addEventListener('click', function(event) {
+                if (event.target.classList.contains('remove-row')) {
+                    event.target.closest('tr').remove();
+                    generateSOW();
+                }
+            });
+        });
+
+        function formatTableData(tableId, headers) {
+            const tableBody = document.querySelector(`#${tableId} tbody`);
+            if (!tableBody) return '';
+
+            let data = [];
+            tableBody.querySelectorAll('tr').forEach(row => {
+                const rowData = [];
+                row.querySelectorAll('input').forEach(input => {
+                    rowData.push(input.value.trim());
+                });
+                if (rowData.some(cell => cell !== '')) { // Only include rows with some content
+                    data.push(rowData);
+                }
+            });
+
+            if (data.length === 0) return '';
+
+            let tableString = '\n';
+            tableString += headers.join(' ,') + '\n';
+            data.forEach(row => {
+                tableString += row.join(' ,') + '\n';
+            });
+            return tableString + '\n';
+        }
+
+        function generateSOW() {
+            let sowContent = '';
+
+            // 1. Statement of Works (SoW) Details [cite: 1]
+            sowContent += `1. Statement of Works (SoW) Details\n`; [cite: 1]
+            sowContent += `Upon execution, this SOW forms part of the Call-Off Contract (reference below). [cite: 2]\n`;
+            sowContent += `The Parties will execute a SOW for each set of Buyer Deliverables required. [cite: 3]\n`;
+            sowContent += `Any ad-hoc Deliverables requirements are to be treated as individual requirements in their own right and the Parties should execute a separate SOW in respect of each, or alternatively agree a Variation to an existing SOW. [cite: 4]\n`;
+            sowContent += `All SOWs must fall within the Specification and provisions of the Call-Off Contact. [cite: 5]\n`;
+            sowContent += `The details set out within this SOW apply only in relation to the Deliverables detailed herein and will not apply to any other SOWs executed or to be executed under this Call-Off Contract, unless otherwise agreed by the Parties in writing.\n\n`; [cite: 6]
+
+            sowContent += `The following table:\n`; [cite: 7]
+            sowContent += `Customer Name, ${document.getElementById('customerName').value}\n`;
+            sowContent += `Supplier Name, ${document.getElementById('supplierName').value}\n`;
+            sowContent += `Subcontractors, ${document.getElementById('subcontractors').value}\n`;
+            sowContent += `Date of SoW , ${document.getElementById('sowDate').value}\n`;
+            sowContent += `SoW Title, ${document.getElementById('sowTitle').value}\n`;
+            sowContent += `Key Personal Buyer, ${document.getElementById('keyPersonalBuyer').value}\n`;
+            sowContent += `Key Personal Supplier, ${document.getElementById('keyPersonalSupplier').value}\n`;
+            sowContent += `SoW Reference, ${document.getElementById('sowReference').value}\n`;
+            sowContent += `SoW Start Date, ${document.getElementById('sowStartDate').value}\n`;
+            sowContent += `SoW End Date, ${document.getElementById('sowEndDate').value}\n`;
+            sowContent += `Duration of SoW, ${document.getElementById('sowDuration').value}\n\n\n`;
+
+            // 2. Call-Off Contract Specification – Deliverables Context [cite: 8]
+            sowContent += `2. Call-Off Contract Specification – Deliverables Context\n\n`; [cite: 8]
+            sowContent += `The following table:\n`; [cite: 9]
+            sowContent += `SOW Deliverables Background \n${document.getElementById('sowDeliverablesBackground').value}\n\n\n`;
+
+            sowContent += `The following table:\n`; [cite: 10]
+            sowContent += `Overview of Requirement : \n"${document.getElementById('overviewOfRequirement').value}"\n\n\n`;
+
+            // 3. Buyer Requirements – SoW Deliverables [cite: 11]
+            sowContent += `3. Buyer Requirements – SoW Deliverables\n\n`; [cite: 11]
+            sowContent += `The following table:\n`; [cite: 12]
+            sowContent += `Outcome Description 1\n${document.getElementById('outcomeDescription1').value}\n\n\n`;
+            sowContent += `The following table:\n`; [cite: 13]
+            sowContent += `Outcome Description 2\n${document.getElementById('outcomeDescription2').value}\n\n\n`;
+            sowContent += `The following table:\n`; [cite: 14]
+            sowContent += `Outcome Description 3\n${document.getElementById('outcomeDescription3').value}\n\n\n`;
+
+            sowContent += formatTableData('milestonesTable', ['Milestone Ref', 'Milestone Description', 'Acceptance Criteria', 'Due Date']); [cite: 15]
+
+            sowContent += `The following table:\n`; [cite: 16]
+            sowContent += `Delivery Plan: \n${document.getElementById('deliveryPlan').value}\n\n\n`;
+
+            sowContent += `The following table:\n`; [cite: 17]
+            sowContent += `Dependencies:\n${document.getElementById('dependencies').value}\n\n\n`;
+
+            // 4. Budget and Resourcing Plan [cite: 18]
+            sowContent += `4. Budget and resourcing plan\n\n`; [cite: 18]
+            sowContent += `Security Applicable to SOW:\n`; [cite: 19]
+            sowContent += `The Supplier confirms that all Supplier Staff working on Buyer Sites and on Buyer Systems and Deliverables, have completed Supplier Staff Vetting in accordance with Paragraph 6 (Security of Supplier Staff) of Part B – Annex 1 (Baseline Security Requirements) of Call-Off Schedule 9 (Security).\n`; [cite: 20]
+            sowContent += `${document.getElementById('securityApplicable').value}\n\n`;
+
+            sowContent += `Cyber Essentials Scheme:\n`; [cite: 21]
+            sowContent += `The Buyer requires the Supplier to have and maintain a Cyber Essentials Plus Certificate for the work undertaken under this SOW, in accordance with Call-Off Schedule 26 (Cyber Essentials Scheme).\n`; [cite: 22]
+            sowContent += `${document.getElementById('cyberEssentials').value}\n\n`;
+
+            sowContent += `SOW Standards:\n`; [cite: 23]
+            sowContent += `[ Insert any specific Standards applicable to this SOW (check Annex 3 of Framework Schedule 6 (Order Form Template, SOW Template and Call-Off Schedules)]\n`; [cite: 24]
+            sowContent += `${document.getElementById('sowStandards').value}\n\n`;
+
+            sowContent += `Performance Management:\n\n`; [cite: 25]
+            sowContent += formatTableData('kpisTable', ['Material KPIs', 'Target', 'Measured by']); [cite: 26]
+            sowContent += `[ Insert Service Levels and/or KPIs – See Call-Off Schedule 14 (Service Levels and Balanced Scorecard]\n\n`; [cite: 27]
+
+            sowContent += `Additional Requirements:\n`; [cite: 28]
+            sowContent += `Annex 1 – Where Annex 1 of Joint Schedule 11 (Processing Data) in the Call-Off Contract does not accurately reflect the data Processor / Controller arrangements applicable to this Statement of Work, the Parties shall comply with the revised Annex 1 attached to this Statement of Work.\n`; [cite: 29]
+            sowContent += `${document.getElementById('additionalRequirements').value}\n\n`;
+
+            sowContent += `Key Supplier Staff:\n\n`; [cite: 30]
+            sowContent += formatTableData('keyStaffTable', ['Key Role', 'Key Staff', 'Contract Details', 'Employment / Engagement Route (incl. inside/outside IR35)']); [cite: 31]
+
+            sowContent += `Additional staff that [Client] can request through sprint planning to support the design and delivery of the assets outlined in this SOW - i.e. where a blend of the above core team and DLUHC staff don’t have the capacity to deliver.\n\n`; [cite: 32]
+            sowContent += formatTableData('optionalStaffTable', ['Optional Role', 'Key Staff', 'Contract Details', 'Employment / Engagement Route (incl. inside/outside IR35)']); [cite: 33]
+            sowContent += `[ Indicate : whether there is any requirement to issue a Status Determination Statement]\n`; [cite: 34]
+            sowContent += `${document.getElementById('statusDetermination').value}\n\n`;
+
+            // 5. SOW Reporting Requirements [cite: 35]
+            sowContent += `5. SOW Reporting Requirements\n`; [cite: 35]
+            sowContent += `[Further to the Supplier providing the management information detailed in Paragraph 6 of Call-Off Schedule 15 (Call Off Contract Management), the Supplier shall also provide the following additional management information under and applicable to this SOW only:\n\n`; [cite: 36]
+            sowContent += formatTableData('reportingTable', ['Ref.', 'Type of Information', 'Which Services does this requirement apply to?', 'Required regularity of Submission']); [cite: 37]
+
+            // 6. Charges [cite: 38]
+            sowContent += `6. Charges\n`; [cite: 38]
+            sowContent += `Call Off Contract Charges:\n`; [cite: 39]
+            sowContent += `${document.getElementById('callOffCharges').value || 'Capped Time and Materials, assuming 1 to 2 days per month in DLUHC London offices'}\n\n`; [cite: 40]
+
+            sowContent += `The following table:\n`; [cite: 41]
+            sowContent += `Supplier resource plan and pricing estimate for 13 weeks\n`; [cite: 41]
+            sowContent += formatTableData('resourcePlanTable', ['Role', 'Time', 'Rate', 'Total per week']);
+            sowContent += `"Travel allowance to council locations outside London as and when required by DLUHC, in accordance with civil service expensing rules: Estimated maximum spend of"\n`; [cite: 41]
+            sowContent += `${document.getElementById('travelAllowance').value}\n`;
+            sowContent += `The estimated maximum value of this SOW (irrespective of the selected charging method) is therefore ${document.getElementById('estimatedMaximumValue').value}\n\n`; [cite: 41]
+
+            sowContent += `Rate Cards Applicable: ${document.getElementById('rateCardsApplicable').value}\n\n`; [cite: 42]
+            sowContent += `Reimbursable Expenses:\n`; [cite: 43]
+            sowContent += `${document.getElementById('reimbursableExpenses').value}\n\n`; [cite: 44]
+
+            // 7. Signatures and Approvals [cite: 45]
+            sowContent += `7. Signatures and Approvals\n`; [cite: 45]
+            sowContent += `Agreement of this SOW\n`; [cite: 46]
+            sowContent += `BY SIGNING this Statement of Work, the Parties agree that it shall be incorporated into Appendix 1 of the Order Form and incorporated into the Call-Off Contract and be legally binding on the Parties:\n\n`; [cite: 47]
+
+            sowContent += `For and on behalf of the Supplier\n`; [cite: 48]
+            sowContent += `Name: ${document.getElementById('supplierNameSig').value}\n`; [cite: 49]
+            sowContent += `Title: ${document.getElementById('supplierTitleSig').value}\n`; [cite: 50]
+            sowContent += `Date: ${document.getElementById('supplierDateSig').value}\n`; [cite: 51]
+            sowContent += `Signature: ${document.getElementById('supplierSignature').value}\n\n`; [cite: 52]
+
+            sowContent += `For and on behalf of the Buyer\n`; [cite: 53]
+            sowContent += `Name: ${document.getElementById('buyerNameSig').value}\n`; [cite: 54]
+            sowContent += `Title: ${document.getElementById('buyerTitleSig').value}\n`; [cite: 55]
+            sowContent += `Date: ${document.getElementById('buyerDateSig').value}\n`; [cite: 56]
+            sowContent += `Signature: ${document.getElementById('buyerSignature').value}\n\n`; [cite: 57]
+
+            // Annex 1 - Data Processing [cite: 58]
+            sowContent += `Annex 1\n\n`; [cite: 58]
+            sowContent += `Data Processing\n`; [cite: 59]
+            sowContent += `Prior to the execution of this Statement of Work, the Parties shall review Annex 1 of Joint Schedule 11 (Processing Data) and if the contents of Annex 1 does not adequately cover the Processor / Controller arrangements covered by this Statement of Work, Annex 1 shall be amended as set out below and the following table shall apply to the Processing activities undertaken under this Statement of Work only:\n`; [cite: 60]
+            sowContent += `[Template Annex 1 of Joint Schedule 11 (Processing Data) Below]\n\n`; [cite: 61]
+
+            // Data Processing Table
+            const dpHeaders = [
+                'Identity of Controller for each Category of Personal Data',
+                'Duration of the Processing',
+                'Nature and purposes of the Processing',
+                'Type of Personal Data',
+                'Categories of Data Subject',
+                'Plan for return and destruction of the data once the Processing is complete, UNLESS requirement under Union or Member State law to preserve that type of data'
+            ];
+            const dpTableBody = document.querySelector('#dataProcessingTable tbody');
+            let dpTableString = 'The following table:\n'; [cite: 62]
+            dpTableBody.querySelectorAll('tr').forEach((row, index) => {
+                const input = row.querySelector('input');
+                if (input) {
+                    dpTableString += `${dpHeaders[index]}, ${input.value.trim()}\n`;
+                }
+            });
+            sowContent += dpTableString + '\n';
+
+
+            sowOutput.textContent = sowContent;
+        }
+
+        // Add event listeners to all form elements to trigger SOW generation on input
+        formElements.forEach(element => {
+            element.addEventListener('input', generateSOW);
+        });
+
+        // Set initial date for SOW Date
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('sowDate').value = today;
+        document.getElementById('supplierDateSig').value = today;
+        document.getElementById('buyerDateSig').value = today;
+
+
+        // Download functionality
+        downloadSOWBtn.addEventListener('click', () => {
+            const filename = `SOW_${document.getElementById('sowReference').value || 'Generated'}_${document.getElementById('sowDate').value || today}.txt`;
+            const element = document.createElement('a');
+            element.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(sowOutput.textContent));
+            element.setAttribute('download', filename);
+            element.style.display = 'none';
+            document.body.appendChild(element);
+            element.click();
+            document.body.removeChild(element);
+        });
+
+        // Initial generation on page load
+        generateSOW();
+    </script>
+</body>
+</html>
